@@ -23,7 +23,7 @@ export const business = {
 };
 
 export const pricing = {
-  range: '$75–$150/hour',
+  range: '$75/hour',
   minimum: '$150',
 };
 
@@ -196,7 +196,7 @@ export const faqs = [
   },
   {
     q: 'How much will my job cost?',
-    a: `Most work runs ${pricing.range} depending on the type of job, with a ${pricing.minimum} minimum per visit. Bigger projects like fences, decks, and sheds get a free written estimate with a set price before any work starts. No hidden costs.`,
+    a: `My rate is ${pricing.range} for all handyman work, with a ${pricing.minimum} minimum per visit. Bigger projects like fences, decks, and sheds get a free written estimate with a set price before any work starts. No hidden costs.`,
   },
   {
     q: 'Will I know what’s going on with my project?',
