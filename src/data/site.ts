@@ -13,8 +13,8 @@ export const business = {
   email: 'wjshambaughjr@gmail.com',
   ccb: '261415',
   yearsExperience: '30+',
-  hours: 'Mon–Fri, 9am–5pm',
-  hoursShort: 'Mon–Fri 9–5',
+  hours: 'Mon–Sat, 8am–6pm',
+  hoursShort: 'Mon–Sat 8–6',
   locality: 'North Portland',
   city: 'Portland',
   region: 'OR',
@@ -208,7 +208,7 @@ export const faqs = [
   },
   {
     q: 'What are your hours?',
-    a: `Monday through Friday, 9am to 5pm. Send a quote request any time and I’ll get back to you the next business day.`,
+    a: `Monday through Saturday, 8am to 6pm. Send a quote request any time and I’ll get back to you the next business day.`,
   },
   {
     q: 'How do I pay?',

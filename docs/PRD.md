@@ -9,7 +9,7 @@
 | **Email** | wjshambaughjr@gmail.com |
 | **Oregon CCB #** | 261415 |
 | **Serves** | Greater Portland metro area (Oregon side only) |
-| **Hours** | Monday–Friday, 9am–5pm |
+| **Hours** | Monday–Saturday, 8am–6pm |
 | **Experience** | 30+ years |
 | **Last updated** | 2026-09-23 |
 
@@ -111,7 +111,7 @@ Both sites were reviewed from live screenshots (desktop, 2026-09-23).
   - Body: Inter 400, 18px, line height 1.6
   - **Logo (chosen): "Bold Block".** A brick-red square with a white serif **A** (Libre Caslon), next to **ALBERTA / CONSTRUCTION** stacked in Inter 900 caps, with "LLC · Handyman Services" in small brick-red caps underneath. The square alone is the icon (favicon, app icon, social avatar). Files are in `/brand`.
 - **Components**
-  - Slim charcoal **top bar**: "📍 North Portland · Mon–Fri 9–5 · Licensed & Insured · CCB #261415", with the phone number on the right
+  - Slim charcoal **top bar**: "📍 North Portland · Mon–Sat 8–6 · Licensed & Insured · CCB #261415", with the phone number on the right
   - **Header:** serif logo · nav · phone icon + number · accent **"Get a Free Quote"** button
   - **Hero:** heavy all-caps headline on white, e.g. **"HONEST HANDYMAN WORK. DONE RIGHT."**, with the subline **"You'll know what's happening, what it costs, and when it'll be done."** and a trust line styled like Neil Kelly's ("30+ Years Experience · Licensed & Insured · CCB #261415 · No Hidden Costs"). A **compact quote form** (name, phone, service, Submit) sits on the right, like My Handyman LA.
   - **Numbered "How it works"** (01–04, accent-colored numbers)
@@ -189,7 +189,7 @@ Footer: phone · email · service area · hours · Oregon CCB # · "Licensed & I
 ### 9.1 Global (every page)
 - **Sticky header** with logo, nav, and a **tap-to-call button** always visible on mobile.
 - **"Get a Free Quote"** button in the header (accent color).
-- **Footer:** (971) 409-6661 · wjshambaughjr@gmail.com · "Based in North Portland, serving the Greater Portland area" · Mon–Fri 9am–5pm · **Oregon CCB #261415** · "Licensed & Insured".
+- **Footer:** (971) 409-6661 · wjshambaughjr@gmail.com · "Based in North Portland, serving the Greater Portland area" · Mon–Sat 8am–6pm · **Oregon CCB #261415** · "Licensed & Insured".
 - **Privacy:** the home street address is **not** shown on the site. Show "North Portland, OR 97217" only. The Google Business Profile should also be a service-area business with the address hidden.
 
 ### 9.2 Home
@@ -207,7 +207,7 @@ Footer: phone · email · service area · hours · Oregon CCB # · "Licensed & I
    - **04 Done right, cleaned up.** The job gets finished on time, the area gets cleaned, and you pay easily by card, Zelle, cash, or check.
 5. **Pricing blurb** (charcoal band): see Section 7.
 6. **Service area:** "Based in North Portland (97217), serving the Greater Portland metro." List of areas (Section 10) + optional simple map.
-7. **FAQ** (4–6 questions): Are you licensed and insured? (Yes, CCB #261415.) How much will it cost? (Rates, $150 minimum, written price on bigger jobs.) Will I know what's going on? (Yes, same-day replies and updates.) How do I pay? What areas do you serve? (Greater Portland, Oregon side.) What are your hours? (Mon–Fri, 9–5.) What if something isn't right after the job? ("Call me and I'll come back and make it right." This is a low-key FAQ answer, not a big guarantee banner.)
+7. **FAQ** (4–6 questions): Are you licensed and insured? (Yes, CCB #261415.) How much will it cost? (Rates, $150 minimum, written price on bigger jobs.) Will I know what's going on? (Yes, same-day replies and updates.) How do I pay? What areas do you serve? (Greater Portland, Oregon side.) What are your hours? (Mon–Sat, 8–6.) What if something isn't right after the job? ("Call me and I'll come back and make it right." This is a low-key FAQ answer, not a big guarantee banner.)
 8. **Final call to action:** "Ready to get it done?" → Call / Quote.
 
 ### 9.3 Services
@@ -280,7 +280,7 @@ Build these **ready to switch on** without a redesign:
 | F4 | Photo uploads on quote form | Should |
 | F5 | Pay Your Invoice page with Square link + Zelle/check/cash info | Must |
 | F6 | Oregon CCB #261415 shown on every page (top bar + footer) | Must |
-| F12 | Business hours (Mon–Fri 9–5) in top bar, footer, and schema markup | Must |
+| F12 | Business hours (Mon–Sat 8–6) in top bar, footer, and schema markup | Must |
 | F7 | "How it works" and FAQ sections on home page | Must |
 | F8 | Gallery and reviews components built but hidden until content exists | Should |
 | F9 | Owner can add photos/reviews/edit text without code (content files or simple CMS) | Should |
@@ -321,7 +321,7 @@ Build these **ready to switch on** without a redesign:
 - [x] Minimum charge: $150
 - [x] Name story: Alberta Street
 - [x] Service area: Greater Portland metro, Oregon side only (not registered in WA)
-- [x] Hours: Mon–Fri, 9am–5pm
+- [x] Hours: Mon–Sat, 8am–6pm
 - [x] Experience: 30+ years
 - [x] Accent color: brick red
 - [x] Bio points (turned into the About copy in Section 9.4)

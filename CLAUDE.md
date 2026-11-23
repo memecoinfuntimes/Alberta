@@ -7,7 +7,7 @@ Full spec: `docs/PRD.md`. Setup and editing guide: `README.md`.
 ## Business facts
 - Alberta Construction LLC, owner Bill. North Portland, OR 97217 (lives on N Alberta St; never put the street number on the site or in the repo).
 - (971) 409-6661 · wjshambaughjr@gmail.com · Oregon CCB #261415 (must appear on every page, required by Oregon law).
-- Mon–Fri 9am–5pm. 30+ years of experience. Licensed & insured.
+- Mon–Sat 8am–6pm. 30+ years of experience. Licensed & insured.
 - $75/hr flat (never say the rate varies by job), $150 minimum per visit, free written estimates on bigger jobs. Never mention materials billing.
 - Serves Greater Portland, **Oregon side only** (not registered in Washington, so no Vancouver/Camas).
 - 16 services in 5 categories, including Pictures & Art (see `src/data/site.ts`).
