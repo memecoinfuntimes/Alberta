@@ -5,7 +5,7 @@ export const business = {
   shortName: 'Alberta Construction',
   owner: 'Bill',
   // Put Bill's photo in /public (e.g. /public/bill.jpg) and set this to '/bill.jpg'.
-  ownerPhoto: '',
+  ownerPhoto: '/bill.webp',
   tagline: 'Honest handyman work. Done right.',
   phone: '(971) 409-6661',
   phoneHref: 'tel:+19714096661',

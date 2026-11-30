@@ -31,7 +31,6 @@ Full spec: `docs/PRD.md`. Setup and editing guide: `README.md`.
 - Netlify form email notifications to wjshambaughjr@gmail.com (owner is setting up in the Netlify UI).
 - The "Powered by Netlify" badge (fixed bottom-right) covers the mobile Free Quote button. Remove it in Netlify settings, or move `.mobile-cta`.
 - Fill `payments.squarePayUrl` and `payments.zelle` once Square/Zelle are set up.
-- Add `business.ownerPhoto` when Bill sends a photo.
 
 ## Working style (owner is on a tight budget)
 - Keep sessions short and focused. Skip screenshots for text-only changes; use them for layout/design changes.
