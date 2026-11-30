@@ -9,13 +9,13 @@ Full spec: `docs/PRD.md`. Setup and editing guide: `README.md`.
 - (971) 409-6661 · wjshambaughjr@gmail.com · Oregon CCB #261415 (must appear on every page, required by Oregon law).
 - Mon–Sat 8am–6pm. 30+ years of experience. Licensed & insured.
 - $75/hr flat (never say the rate varies by job), $150 minimum per visit, free written estimates on bigger jobs. Never mention materials billing.
-- Service area: **Portland city limits west of 82nd Ave, and north of SE Woodstock Blvd in Southeast** (no suburbs; never Washington, not registered there). Southwest Portland is in.
+- **No service area on the site.** Owner doesn't want the site to say where he works; only that he's licensed in Oregon (CCB). Never mention Washington (not registered there).
 - 16 services in 5 categories, including Pictures & Art (see `src/data/site.ts`).
 - One job photo so far: a fence, used as the home hero background (`public/fence-hero.webp`, `fence-hero-900.webp` on mobile). No reviews yet. The gallery and reviews sections render automatically once `workPhotos` / `reviews` have entries.
 
 ## Tech
 - Astro static site, plain CSS (`src/styles/global.css`), Inter + Libre Caslon via @fontsource, Lucide icons via `src/components/Icon.astro`.
-- **Almost all content is in `src/data/site.ts`**: business info, pricing, payments, services, service area, FAQs, reviews, photos.
+- **Almost all content is in `src/data/site.ts`**: business info, pricing, payments, services, FAQs, reviews, photos.
 - Pages: `src/pages/` (index, services, about, quote, pay, thanks, 404). Layout: `src/layouts/Base.astro`.
 - Logo: round badge (Mt. Hood, Portland skyline, trees) in `public/logo-256.webp` / `logo-512.webp`, used by `src/components/Logo.astro`; favicon `public/favicon.svg`. `brand/` still holds the older "Bold Block" files, no longer used on the site.
 - Quote forms (`quick-quote` on home, `quote` on /quote/) use Netlify Forms and post to `/thanks/`. Form detection is ON in Netlify.
@@ -29,7 +29,6 @@ Full spec: `docs/PRD.md`. Setup and editing guide: `README.md`.
 ## Open to-dos
 - Netlify form email notifications to wjshambaughjr@gmail.com (owner is setting up in the Netlify UI).
 - The "Powered by Netlify" badge (fixed bottom-right) covers the mobile Free Quote button. Remove it in Netlify settings, or move `.mobile-cta`.
-- Match the site's service-area list (`serviceArea` in `site.ts`) to the Google Business Profile.
 - Fill `payments.squarePayUrl` and `payments.zelle` once Square/Zelle are set up.
 - Add `business.ownerPhoto` when Bill sends a photo.
 

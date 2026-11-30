@@ -8,7 +8,7 @@ import Faq from '../components/Faq.astro';
 import Reviews from '../components/Reviews.astro';
 import WorkGallery from '../components/WorkGallery.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { allServices, business, featuredServiceSlugs, pricing, serviceArea } from '../data/site';
+import { allServices, business, featuredServiceSlugs, pricing } from '../data/site';
 
 const featured = featuredServiceSlugs
   .map((slug) => allServices.find((s) => s.slug === slug))
@@ -86,7 +86,7 @@ const steps = [
         <h1>Honest handyman work. <span>Done right.</span></h1>
         <p class="hero-sub">
           You’ll know what’s happening, what it costs, and when it’ll be done. Fences, decks, painting, repairs
-          and more across Portland.
+          and more.
         </p>
         <div class="btn-group">
           <a class="btn btn-primary" href={business.phoneHref}><Icon name="phone" size={18} /> Call {business.phone}</a>
@@ -235,30 +235,6 @@ const steps = [
   </section>
 
   <Reviews />
-
-  <section class="section" aria-labelledby="area-title">
-    <div class="container area-layout">
-      <SectionHead
-        id="area-title"
-        eyebrow="Service Area"
-        title="Your neighbor on Alberta Street"
-        intro={`Based in ${business.locality} (${business.postalCode}) and working across most of Portland: everywhere west of 82nd Ave, and north of SE Woodstock Blvd in Southeast.`}
-      />
-      <div>
-        <ul class="area-list">
-          {
-            serviceArea.map((a) => (
-              <li>
-                <strong>{a.region}</strong>
-                <span>{a.places}</span>
-              </li>
-            ))
-          }
-        </ul>
-        <p class="area-note">Not sure if you’re in the area? Just ask.</p>
-      </div>
-    </div>
-  </section>
 
   <section class="section section-gray" aria-labelledby="faq-title">
     <div class="container">

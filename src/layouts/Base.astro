@@ -5,7 +5,7 @@ import '@fontsource/libre-caslon-text/700.css';
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import Logo from '../components/Logo.astro';
-import { business, serviceArea } from '../data/site';
+import { business } from '../data/site';
 
 interface Props {
   title: string;
@@ -39,10 +39,6 @@ const schema = {
     postalCode: business.postalCode,
     addressCountry: 'US',
   },
-  areaServed: [
-    'Portland, OR',
-    ...serviceArea.flatMap((a) => a.places.split(', ').map((p) => `${p}, Portland, OR`)),
-  ],
   openingHoursSpecification: {
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
@@ -149,9 +145,9 @@ const schema = {
           </ul>
         </div>
         <div>
-          <h2 class="footer-heading">Service Area</h2>
+          <h2 class="footer-heading">Licensing</h2>
           <p class="footer-text">
-            Based in {business.locality}, OR {business.postalCode}. Serving Portland west of 82nd Ave and north of SE Woodstock.
+            Licensed in Oregon with the Construction Contractors Board, CCB #{business.ccb}. Fully insured.
           </p>
         </div>
         <div>

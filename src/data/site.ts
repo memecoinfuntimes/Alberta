@@ -19,7 +19,6 @@ export const business = {
   city: 'Portland',
   region: 'OR',
   postalCode: '97217',
-  serviceAreaSummary: 'Portland, west of 82nd Ave and north of SE Woodstock',
 };
 
 export const pricing = {
@@ -182,14 +181,6 @@ export const featuredServiceSlugs = [
   'property-clean-ups',
 ];
 
-export const serviceArea = [
-  { region: 'North', places: 'St. Johns, Kenton, Arbor Lodge, Overlook, Portsmouth, University Park, Piedmont, Humboldt, Boise, Eliot' },
-  { region: 'Northeast', places: 'Alberta Arts, Concordia, Woodlawn, Sabin, Irvington, Grant Park, Hollywood, Beaumont-Wilshire, Rose City Park, Roseway, Cully' },
-  { region: 'Southeast', places: 'Buckman, Hosford-Abernethy, Brooklyn, Richmond, Sunnyside, Mt. Tabor, Laurelhurst, Kerns, Creston-Kenilworth, Foster-Powell, Reed, Woodstock' },
-  { region: 'Northwest & Downtown', places: 'Pearl, Nob Hill, Goose Hollow, Downtown, Linnton' },
-  { region: 'Southwest', places: 'Hillsdale, Multnomah Village, Burlingame, South Portland, Marquam Hill' },
-];
-
 export const faqs = [
   {
     q: 'Are you licensed and insured?',
@@ -202,10 +193,6 @@ export const faqs = [
   {
     q: 'Will I know what’s going on with my project?',
     a: 'Yes. Calls and texts are returned the same business day, and you’ll get updates as the job moves along. You’ll know when I’m coming, what I’m doing, and when it’ll be done.',
-  },
-  {
-    q: 'What areas do you serve?',
-    a: 'I’m based in North Portland and work across most of the city: North, Northeast, Northwest, Downtown, Southwest, and Southeast Portland west of 82nd Ave and north of SE Woodstock Blvd. Not sure if you’re in? Just ask.',
   },
   {
     q: 'What are your hours?',
