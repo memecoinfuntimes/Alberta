@@ -12,6 +12,7 @@ export const business = {
   smsHref: 'sms:+19714096661',
   email: 'wjshambaughjr@gmail.com',
   ccb: '261415',
+  leadCert: 'Oregon Certified Lead-Based Paint Renovator',
   yearsExperience: '30+',
   hours: 'Mon–Sat, 8am–6pm',
   hoursShort: 'Mon–Sat 8–6',
@@ -184,7 +185,7 @@ export const featuredServiceSlugs = [
 export const faqs = [
   {
     q: 'Are you licensed and insured?',
-    a: `Yes. Alberta Construction LLC is licensed with the Oregon Construction Contractors Board (CCB #${business.ccb}) and fully insured.`,
+    a: `Yes. Alberta Construction LLC is licensed with the Oregon Construction Contractors Board (CCB #${business.ccb}) and fully insured. I’m also an Oregon Certified Lead-Based Paint Renovator, trained in lead-safe work practices for older homes.`,
   },
   {
     q: 'How much will my job cost?',

@@ -48,7 +48,7 @@ import { business } from '../../data/site';
           </li>
         </ul>
         <p>
-          I’m licensed and insured (Oregon CCB #{business.ccb}), and I’d be glad to help with your next project, big
+          I’m licensed and insured (Oregon CCB #{business.ccb}), an Oregon Certified Lead-Based Paint Renovator, and I’d be glad to help with your next project, big
           or small. Give me a call at <a href={business.phoneHref}>{business.phone}</a>.
         </p>
       </div>
@@ -64,6 +64,7 @@ import { business } from '../../data/site';
           <ul class="check-list">
             <li><Icon name="check" size={20} /> {business.yearsExperience} years of experience</li>
             <li><Icon name="check" size={20} /> Licensed &amp; insured, Oregon CCB #{business.ccb}</li>
+            <li><Icon name="check" size={20} /> {business.leadCert}</li>
             <li><Icon name="check" size={20} /> Based on Alberta Street, North Portland</li>
             <li><Icon name="check" size={20} /> {business.hours}</li>
             <li><Icon name="check" size={20} /> Same-business-day replies</li>

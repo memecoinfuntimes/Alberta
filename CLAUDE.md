@@ -7,6 +7,7 @@ Full spec: `docs/PRD.md`. Setup and editing guide: `README.md`.
 ## Business facts
 - Alberta Construction LLC, owner Bill. North Portland, OR 97217 (lives on N Alberta St; never put the street number on the site or in the repo).
 - (971) 409-6661 · wjshambaughjr@gmail.com · Oregon CCB #261415 (must appear on every page, required by Oregon law).
+- Oregon Certified Lead-Based Paint Renovator (`business.leadCert`), shown in hero badges, About, FAQ and footer.
 - Mon–Sat 8am–6pm. 30+ years of experience. Licensed & insured.
 - $75/hr flat (never say the rate varies by job), $150 minimum per visit, free written estimates on bigger jobs. Never mention materials billing.
 - **No service area on the site.** Owner doesn't want the site to say where he works; only that he's licensed in Oregon (CCB). Never mention Washington (not registered there).
