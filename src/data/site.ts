@@ -19,7 +19,7 @@ export const business = {
   city: 'Portland',
   region: 'OR',
   postalCode: '97217',
-  serviceAreaSummary: 'Greater Portland, Oregon side',
+  serviceAreaSummary: 'Portland, west of 82nd Ave and north of SE Woodstock',
 };
 
 export const pricing = {
@@ -183,10 +183,11 @@ export const featuredServiceSlugs = [
 ];
 
 export const serviceArea = [
-  { region: 'Portland', places: 'North, Northeast, Southeast, Southwest & Northwest Portland' },
-  { region: 'Westside', places: 'Beaverton, Hillsboro, Tigard, Tualatin, Sherwood' },
-  { region: 'South', places: 'Lake Oswego, West Linn, Milwaukie, Oregon City, Happy Valley, Clackamas' },
-  { region: 'East', places: 'Gresham, Troutdale, Fairview' },
+  { region: 'North', places: 'St. Johns, Kenton, Arbor Lodge, Overlook, Portsmouth, University Park, Piedmont, Humboldt, Boise, Eliot' },
+  { region: 'Northeast', places: 'Alberta Arts, Concordia, Woodlawn, Sabin, Irvington, Grant Park, Hollywood, Beaumont-Wilshire, Rose City Park, Roseway, Cully' },
+  { region: 'Southeast', places: 'Buckman, Hosford-Abernethy, Brooklyn, Richmond, Sunnyside, Mt. Tabor, Laurelhurst, Kerns, Creston-Kenilworth, Foster-Powell, Reed, Woodstock' },
+  { region: 'Northwest & Downtown', places: 'Pearl, Nob Hill, Goose Hollow, Downtown, Linnton' },
+  { region: 'Southwest', places: 'Hillsdale, Multnomah Village, Burlingame, South Portland, Marquam Hill' },
 ];
 
 export const faqs = [
@@ -204,7 +205,7 @@ export const faqs = [
   },
   {
     q: 'What areas do you serve?',
-    a: 'I’m based in North Portland and work anywhere in the Greater Portland metro on the Oregon side, including Beaverton, Lake Oswego, Milwaukie, Gresham, and more.',
+    a: 'I’m based in North Portland and work across most of the city: North, Northeast, Northwest, Downtown, Southwest, and Southeast Portland west of 82nd Ave and north of SE Woodstock Blvd. Not sure if you’re in? Just ask.',
   },
   {
     q: 'What are your hours?',

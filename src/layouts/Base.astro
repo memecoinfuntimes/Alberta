@@ -41,9 +41,7 @@ const schema = {
   },
   areaServed: [
     'Portland, OR',
-    ...serviceArea
-      .filter((a) => a.region !== 'Portland')
-      .flatMap((a) => a.places.split(', ').map((p) => `${p}, OR`)),
+    ...serviceArea.flatMap((a) => a.places.split(', ').map((p) => `${p}, Portland, OR`)),
   ],
   openingHoursSpecification: {
     '@type': 'OpeningHoursSpecification',
@@ -153,7 +151,7 @@ const schema = {
         <div>
           <h2 class="footer-heading">Service Area</h2>
           <p class="footer-text">
-            Based in {business.locality}, OR {business.postalCode}. Serving the Greater Portland metro, Oregon side.
+            Based in {business.locality}, OR {business.postalCode}. Serving Portland west of 82nd Ave and north of SE Woodstock.
           </p>
         </div>
         <div>

@@ -9,7 +9,7 @@ Full spec: `docs/PRD.md`. Setup and editing guide: `README.md`.
 - (971) 409-6661 · wjshambaughjr@gmail.com · Oregon CCB #261415 (must appear on every page, required by Oregon law).
 - Mon–Sat 8am–6pm. 30+ years of experience. Licensed & insured.
 - $75/hr flat (never say the rate varies by job), $150 minimum per visit, free written estimates on bigger jobs. Never mention materials billing.
-- Serves Greater Portland, **Oregon side only** (not registered in Washington, so no Vancouver/Camas).
+- Service area: **Portland city limits west of 82nd Ave, and north of SE Woodstock Blvd in Southeast** (no suburbs; never Washington, not registered there). Southwest Portland is in.
 - 16 services in 5 categories, including Pictures & Art (see `src/data/site.ts`).
 - One job photo so far: a fence, used as the home hero background (`public/fence-hero.webp`, `fence-hero-900.webp` on mobile). No reviews yet. The gallery and reviews sections render automatically once `workPhotos` / `reviews` have entries.
 
